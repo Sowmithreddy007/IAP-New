@@ -1,0 +1,9 @@
+*.log
+.DS_Store
+.env
+core/node_modules
+core/vendor
+core/storage/*.key
+core/storage/pail
+/build
+/hot

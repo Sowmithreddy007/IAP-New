@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply font-serif antialiased bg-claude-50 text-claude-800 selection:bg-claude-200 selection:text-claude-900;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-sans font-bold tracking-tight text-claude-900;
+    }
+
+    p, li, blockquote {
+        @apply font-serif;
+    }
+
+    button, input, select, textarea, a, nav, table, th, td {
+        @apply font-sans;
+    }
+    
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+        background: theme('colors.claude.200');
+        border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: theme('colors.claude.900');
+    }
+}
+
+@layer utilities {
+    .claude-card {
+        @apply bg-white border border-claude-200 rounded shadow-claude transition-all duration-300 hover:shadow-claude-hover;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center px-5 py-2.5 rounded text-sm font-medium text-white bg-claude-900 hover:bg-black focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-claude-900 transition-colors duration-200;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center px-5 py-2.5 border border-claude-200 rounded text-sm font-medium text-claude-800 bg-white hover:bg-claude-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-claude-900 transition-colors duration-200;
+    }
+}
